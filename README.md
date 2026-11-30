@@ -1,4 +1,8 @@
-
+<div align="center">
+  <img src="file_000000005bc88210b6cfe729816bb90a.png"
+       width="100%"
+       alt="Nima Nasr - Frontend Developer" />
+</div>
 <div align="center">
 
 # Hi, I'm Nima Nasr 👋
